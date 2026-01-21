@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Consumer/Consumer.csproj" />
+  <Project Path="ConsumerTwo/ConsumerTwo.csproj" Id="5f86ae34-b278-4e6b-9b11-aa6c1468db28" />
+  <Project Path="Producer/Producer.csproj" />
+</Solution>
